@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Agentic AI Frameworks"
             }
+          },
+          {
+            "id": "b90712104c8b4231",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,7 +205,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "27bc264a538e3872",
+  "active": "b90712104c8b4231",
   "lastOpenFiles": [
     "Agentic AI Frameworks.md",
     "Stat135/Hypothesis Testing.md",
