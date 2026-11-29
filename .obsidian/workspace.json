@@ -22,15 +22,15 @@
             }
           },
           {
-            "id": "b90712104c8b4231",
+            "id": "cbc1cf70b1b093b3",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "image",
               "state": {
-                "currentVersion": "1.15.1"
+                "file": "Pasted image 20261110181148.png"
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261110181148"
             }
           }
         ],
@@ -103,8 +103,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "620b7056f36830f6",
@@ -205,8 +204,14 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "b90712104c8b4231",
+  "active": "cbc1cf70b1b093b3",
   "lastOpenFiles": [
+    "Pasted image 20261118082811.png",
+    "Stat154/img/Pasted image 20261118085016.png",
+    "Pasted image 20261110181148.png",
+    "Pasted image 20261029091921.png",
+    "Pasted image 20261029070000.png",
+    "Stat154/Lab 10 + 11 Oral Exam Prep.md",
     "Agentic AI Frameworks.md",
     "Stat135/Hypothesis Testing.md",
     "Stat154/Cross Validation.md",
@@ -214,10 +219,7 @@
     "MBN10/Monday 11.9.md",
     "Stat154/Neural Networks.md",
     "Stat135/Stat 135.md",
-    "Pasted image 20261118085016.png",
-    "Pasted image 20261118082811.png",
     "Stat135/Confidence Intervals.md",
-    "Pasted image 20261110181148.png",
     "Untitled.md",
     "Stat155 Game Theory/Social Choice.md",
     "Stat154/Regret Decomposition.md",
@@ -234,10 +236,6 @@
     "Stat159/Workflows.md",
     "Stat159/Quarto Websites.md",
     "Stat159/Make.md",
-    "Stat135/Efficiency and Consistency.md",
-    "Stat135/Bootstrap.md",
-    "Pasted image 20261029091921.png",
-    "Pasted image 20261029070000.png",
     "Stat135/img/Pasted image 20261027175351.png",
     "Stat135/img/Pasted image 20261014002718.png",
     "Stat135/img/Pasted image 20261013012129.png",
