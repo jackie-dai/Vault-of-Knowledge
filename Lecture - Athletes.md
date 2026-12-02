@@ -20,3 +20,13 @@ There are three main contributions to fatigue
 - Glycogen depletion
 - Dehydration 
 - Drop in muscle PH
+
+Between exercises sessions, replenish glycogen levels with carbohydrates
+
+Creatine supports phosphocreatine to help regenerate ATP
+
+
+VO2 Max = cardiac output * arterial-venous oxygen difference
+cardiac output: blood bumped per minute
+oxygen difference: amount of oxygen removed from each unit of blood
+
