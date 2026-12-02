@@ -12,4 +12,4 @@ Benefits
 	- weak connective tissues -> bleeding gums, bruising, and poor wound healing
 
 Sources of vitamin C are fruits and vegetables. 
-- to get the most vitamin c from food
+- to get the most vitamin c from food, steam it because the vitamins leech into the cooking water
