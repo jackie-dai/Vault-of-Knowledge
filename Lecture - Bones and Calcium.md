@@ -10,3 +10,6 @@ Total body water percentage is 60%
 
 Aldosterine retains sodium
 ADH retains water
+
+
+WHen blood calcium goes down, PTH rises -> kidney keeps more calcioum and execretes phosphate
