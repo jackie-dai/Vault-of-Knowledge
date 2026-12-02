@@ -16,4 +16,7 @@ With long endurance training, muscle glycogen use tends to fall and uses more fa
 
 When fitness improves, the body uses up more fat and less muscle glycogen.
 
-
+There are three main contributions to fatigue
+- Glycogen depletion
+- Dehydration 
+- Drop in muscle PH
