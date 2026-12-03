@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lecture - Alcohol.md",
+                "file": "Stat154/Cross Validation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lecture - Alcohol"
+              "title": "Cross Validation"
             }
           }
         ],
@@ -126,7 +126,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "cross vali",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -157,7 +157,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -264,6 +265,7 @@
   },
   "active": "4414607b4bf3ae89",
   "lastOpenFiles": [
+    "Pasted image 20261203151210.png",
     "Lecture - Alcohol.md",
     "Lecture - Bones and Calcium.md",
     "Lecture - Water-Soluble Vitamins.md",
@@ -296,7 +298,6 @@
     "MBN10/Muscle and Exericse.md",
     "MBN10/Does Diet Composition Matter in Weight Loss.md",
     "MBN10/Carbohydrates.md",
-    "MBN10/Insulin and Diabetes.md",
     "Stat135/img/Pasted image 20261027175351.png",
     "Stat135/img/Pasted image 20261014002718.png",
     "Stat135/img/Pasted image 20261013012129.png",

@@ -8,7 +8,7 @@ X = (X_train, y_train), Y=(X_val, y_val)
 Now fit the model on X and compute the loss with the validation data. 
 
 ## Cross Validation
-
+![[Pasted image 20261203151210.png]]
 
 This is for one fold
 ![[Pasted image 20261006113426.png]]
