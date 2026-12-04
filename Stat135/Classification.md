@@ -9,3 +9,7 @@ Confusion matrix
 ![[Pasted image 20261204133351.png]]
 
 Evaluating 
+
+## ROC Curves
+
+![[Pasted image 20261204153859.png]]*x axis is the cut of
