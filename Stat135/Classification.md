@@ -11,5 +11,7 @@ Confusion matrix
 Evaluating 
 
 ## ROC Curves
+Can be used to compare models
 
-![[Pasted image 20261204153859.png]]*x axis is the cut of
+
+![[Pasted image 20261204153859.png]]*x axis is the cut off value c (keep in mind the c is decreasing). and we are plotting the TPR against the FPR
