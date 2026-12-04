@@ -1,0 +1,3 @@
+
+![[Pasted image 20261204131546.png|424]]
+CV error closely follows the test error. Although CV error is an average of the test error for all folds, it is a good estimate for what the test error would be.
