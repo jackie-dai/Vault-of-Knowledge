@@ -7,3 +7,5 @@ CV error closely follows the test error. Although CV error is an average of the 
  
 Confusion matrix
 ![[Pasted image 20261204133351.png]]
+
+Evaluating 
