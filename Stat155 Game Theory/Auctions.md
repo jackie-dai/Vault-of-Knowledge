@@ -6,5 +6,5 @@ t: the amount you pay if you win the auction
 
 Utility function
 $$
-u_
+u_i
 $$
