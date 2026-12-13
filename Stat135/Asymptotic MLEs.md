@@ -29,4 +29,8 @@ $$
 $$
 
 
+## Wald Test and LRT
+![[Pasted image 20261213091248.png]]
 
+LRT: measures the vertical height difference
+Wald: measures the horizontal difference

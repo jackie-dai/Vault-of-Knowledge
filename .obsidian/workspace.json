@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Stat155 Game Theory/Auctions.md",
+                "file": "Stat135/Asymptotic MLEs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Auctions"
+              "title": "Asymptotic MLEs"
             }
           }
         ],
@@ -220,10 +220,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1a93259cabede32e",
+  "active": "c0b4250fc02afa12",
   "lastOpenFiles": [
-    "Stat135/Classification.md",
+    "Pasted image 20261213091248.png",
     "Stat155 Game Theory/Auctions.md",
+    "Stat135/Classification.md",
     "Pasted image 20261204153859.png",
     "Pasted image 20261204133351.png",
     "Pasted image 20261204131546.png",
@@ -258,7 +259,6 @@
     "MBN10/Carbohydrates, Digestion, and Glucose.md",
     "MBN10/Muscle and Exericse.md",
     "MBN10/Does Diet Composition Matter in Weight Loss.md",
-    "MBN10/Carbohydrates.md",
     "Stat154/img",
     "MBN10/img",
     "3A",
