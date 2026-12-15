@@ -21,3 +21,8 @@ Built a design application on one prompt that ran for 25 hours. It used a loop t
 - PLANS.md
 	- milestones
 
+
+
+Misc
+https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast
+https://developers.openai.com/blog/building-afterlight-with-astra
