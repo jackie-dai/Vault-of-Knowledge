@@ -2,9 +2,12 @@
 AGENTS.md and /docs
 
 https://openai.com/index/harness-engineering/
+- using AGENTS.md as a table of contents
+- /docs to contain smaller specs for each case
 
 
-using AGENTS.md as a table of contents
+[Long Horizon Tasks with Codex](https://developers.openai.com/blog/run-long-horizon-tasks-with-codex?utm_source=chatgpt.com)
+Built a design application on one prompt that ran for 25 hours. It used a loop that iterated through defined milestones and followed the guidelines specified in /docs
 
 /docs
 - DOCUMENTATION.md
@@ -15,3 +18,6 @@ using AGENTS.md as a table of contents
 	- known issues + follow up
 - IMPLEMENT.md
 	- steps to execute a fix or new feature
+- PLANS.md
+	- milestones
+
