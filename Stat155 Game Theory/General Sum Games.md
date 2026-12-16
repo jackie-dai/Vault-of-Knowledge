@@ -26,5 +26,4 @@ Pareto optimal: An outcome where no pareto improvements can be made.
 
 *The nash equilibrium is not always pareto optimal*
 
-
-	 
+## Equilibria Evolutionarily Stable (ESS)

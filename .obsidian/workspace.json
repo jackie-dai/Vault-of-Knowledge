@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AI Engineering/Resources.md",
+                "file": "Stat155 Game Theory/General Sum Games.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Resources"
+              "title": "General Sum Games"
             }
           },
           {
@@ -250,13 +250,13 @@
   },
   "active": "5e871c9ab0920822",
   "lastOpenFiles": [
+    "AI Engineering/Resources.md",
     "AI Engineering/Agentic AI Frameworks.md",
     "Stat155 Game Theory/Social Choice.md",
     "Stat155 Game Theory/Auctions.md",
     "Stat155 Game Theory/Chapter 1 - Combinatorial Games.md",
     "Stat155 Game Theory/General Sum Games.md",
     "Stat155 Game Theory/Zero Sum Games.md",
-    "AI Engineering/Resources.md",
     "Stat135/Robustness.md",
     "AI Engineering",
     "Untitled.base",
