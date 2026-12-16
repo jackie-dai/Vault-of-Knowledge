@@ -15,4 +15,13 @@ $$
 \hat{R}=\frac{1}{n} \Sigma_i L(y,f(x))
 $$
 
-True Risk**
+**True Risk (population risk)**
+Estimating the risk on future unseen data.
+For squared loss it is 
+$$
+R=E[(Y-f(X))^2]
+$$
+**Empirical Risk Minimization (ERM)**
+$$
+\ha
+$$
