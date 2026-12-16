@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Stat155 Game Theory/Zero Sum Games.md",
+                "file": "Stat155 Game Theory/Social Choice.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Zero Sum Games"
+              "title": "Social Choice"
             }
           }
         ],
@@ -250,7 +250,11 @@
   },
   "active": "d083401dec9d6a85",
   "lastOpenFiles": [
+    "Stat155 Game Theory/Auctions.md",
+    "Stat155 Game Theory/Chapter 1 - Combinatorial Games.md",
     "Stat155 Game Theory/General Sum Games.md",
+    "Stat155 Game Theory/Social Choice.md",
+    "Stat155 Game Theory/Zero Sum Games.md",
     "AI Engineering/Resources.md",
     "AI Engineering/Agentic AI Frameworks.md",
     "Stat135/Robustness.md",
@@ -265,7 +269,6 @@
     "Stat135/img/Pasted image 20261029091921.png",
     "Stat135/img/Pasted image 20261029070000.png",
     "Stat135/Asymptotic MLEs.md",
-    "Stat155 Game Theory/Auctions.md",
     "Stat135/Classification.md",
     "MBN10/Lecture - Alcohol.md",
     "Stat154/Cross Validation.md",
@@ -282,12 +285,9 @@
     "Stat154/Neural Networks.md",
     "Stat135/Stat 135.md",
     "Stat135/Confidence Intervals.md",
-    "Stat155 Game Theory/Social Choice.md",
     "Stat154/Regret Decomposition.md",
     "Cross Valdi.md",
     "Stat154/VC Dimension.md",
-    "Stat159/Licenses.md",
-    "MBN10/Proteins.md",
     "Stat154/img",
     "MBN10/img",
     "3A",
