@@ -27,3 +27,15 @@ Pareto optimal: An outcome where no pareto improvements can be made.
 *The nash equilibrium is not always pareto optimal*
 
 ## Equilibria Evolutionarily Stable (ESS)
+To measure if a mutant strategy z will spread, we need to check if there is a evolutionarily stable strategy. Stable meaning that the resident x resists the mutant z, making it less frequent or cease to exist.
+
+To check if a strategy is ESS, check two conditions
+$$
+(a) \space z^TAx \le x^TAx
+\break
+$$
+if they are equal
+$$
+(b) \space check \space z^TAz < x^TAz
+$$
+for some mutant strategy z (any strategy different from x)
