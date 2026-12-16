@@ -26,3 +26,5 @@ Built a design application on one prompt that ran for 25 hours. It used a loop t
 Misc
 https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast
 https://developers.openai.com/blog/building-afterlight-with-astra
+
+https://cloud.google.com/blog/topics/developers-practitioners/production-ready-ai-with-google-cloud-learning-path
