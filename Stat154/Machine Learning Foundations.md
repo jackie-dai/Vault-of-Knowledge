@@ -9,8 +9,10 @@ $$
 L(y, f(x)) = (y-f(x))^2
 $$
 
-Empirical Risk
+**Empirical Risk**
 L1 and L2 loss are only for one observation. To compute the loss across the dataset, we can average the loss.
 $$
 \hat{R}=\frac{1}{n} \Sigma_i L(y,f(x))
 $$
+
+True Risk**
