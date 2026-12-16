@@ -23,5 +23,6 @@ R=E[(Y-f(X))^2]
 $$
 **Empirical Risk Minimization (ERM)**
 $$
-\ha
+\hat{f}=\underset{f\in F}{argmin}\space \hat{R(f)}
 $$
+Finding the function class that minimizes the empirical risk
