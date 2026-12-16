@@ -21,7 +21,7 @@ Built a design application on one prompt that ran for 25 hours. It used a loop t
 - PLANS.md
 	- milestones
 
-
+[How to use goals in codex](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex)
 
 Misc
 https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast
