@@ -16,3 +16,16 @@ X=
 	0 & 0 & 1
 	\end{bmatrix}
 $$
+We typically use $X^TX$ to sum up the observations for each group.
+
+$X^Ty$ is the sum of the outcomes for each entry
+
+Now, apply the OLS normal equations
+$$
+X^TX\hat{\beta}=X^Ty
+$$
+
+To estimate $\beta$, divide the sum of the outcomes by the number of observations for each group
+$$
+\hat{\beta}= \frac{S_k}{N_k}
+$$
