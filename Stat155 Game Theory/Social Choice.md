@@ -46,7 +46,7 @@ When the social preference is not transitive, therefore forming a cycle.
 This happens when each candidate loses at least one pairwise contest, meaning there is no Condorcet winner
 
 	
-###  Instant Runoff Voting (IRV)
+### Instant Runoff Voting (IRV)
 In a round with m>2 candidates, the candidate with the fewest first place votes is eliminated, then a new round begins amongst the m-1 candidates. 
 
 When m=2 candidates, a majority rule is applied to elect the winner.
