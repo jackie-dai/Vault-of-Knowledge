@@ -10,7 +10,10 @@ The candidate that wins all pairwise contests is selected as the winner.
 The candidate with the most first place rankings is selected as the winner.
 
 ### Borda Counting
+Assign 3, 2, 1 for each rank, respectively
+Mutipy the number of votes but the rank and order by majority
 
+3
 
 ## Definitions
 - $\Gamma$ the set of candidates.
