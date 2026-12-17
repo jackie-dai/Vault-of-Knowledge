@@ -25,7 +25,7 @@ $$
 X^TX\hat{\beta}=X^Ty
 $$
 
-To estimate $\beta$, divide the sum of the outcomes by the number of observations for each group
+To estimate the OLS coefficient $\beta$, divide the sum of the outcomes by the number of observations for each group
 $$
 \hat{\beta}= \frac{S_k}{N_k}
 $$
