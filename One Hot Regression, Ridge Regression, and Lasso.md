@@ -12,4 +12,7 @@ For example for measuring the number of customers in a store morning, day, and n
 The design matrix would look like
 $$
 X=
+	\begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 
+	0 & 0 & 1
+	\end{bmatrix}
 $$
