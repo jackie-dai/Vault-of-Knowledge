@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "One Hot Regression, Ridge Regression, and Lasso.md",
+                "file": "AI Engineering/Resources.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "One Hot Regression, Ridge Regression, and Lasso"
+              "title": "Resources"
             }
           },
           {
@@ -278,8 +278,9 @@
   },
   "active": "693309ff777624db",
   "lastOpenFiles": [
-    "Stat155 Game Theory/Social Choice.md",
+    "AI Engineering/Agentic AI Frameworks.md",
     "One Hot Regression, Ridge Regression, and Lasso.md",
+    "Stat155 Game Theory/Social Choice.md",
     "Stat155 Game Theory/Auctions.md",
     "Stat154/Machine Learning Foundations.md",
     "Stat154/Neural Networks.md",
@@ -288,7 +289,6 @@
     "Stat154/Regret Decomposition.md",
     "Stat155 Game Theory/General Sum Games.md",
     "AI Engineering/Resources.md",
-    "AI Engineering/Agentic AI Frameworks.md",
     "Stat155 Game Theory/Chapter 1 - Combinatorial Games.md",
     "Stat155 Game Theory/Zero Sum Games.md",
     "Stat135/Robustness.md",
