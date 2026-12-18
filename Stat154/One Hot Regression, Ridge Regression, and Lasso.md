@@ -29,3 +29,17 @@ To estimate the OLS coefficient $\beta$, divide the sum of the outcomes by the n
 $$
 \hat{\beta}= \frac{S_k}{N_k}
 $$
+
+## Regularization
+When fitting linear regression onto data, it may overfit, focusing too much on outliers or noisy data. Regularization punishes high coefficients and lessens their impact on the result. Aims to shrink variance **at the expense of bias**.
+
+### L1 Regularization Lasso
+
+$$
+penalty=\lambda \sum_{j=1}|\beta_{j}|
+$$
+### L2 Regularization Ridge
+
+$$
+penalty=\lambda \sum_{j=1}\beta_{j}^2
+$$
