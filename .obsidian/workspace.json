@@ -25,14 +25,12 @@
             "id": "c31b3c8129270574",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Stat154/One Hot Regression, Ridge Regression, and Lasso.md",
-                "mode": "source",
-                "source": false
+                "file": "Cooking/Recipes/Grains/Spicy, Crunchy, Creamy Polenta.pdf"
               },
-              "icon": "lucide-file",
-              "title": "One Hot Regression, Ridge Regression, and Lasso"
+              "icon": "lucide-file-text",
+              "title": "Spicy, Crunchy, Creamy Polenta"
             }
           },
           {
@@ -278,13 +276,13 @@
   },
   "active": "c31b3c8129270574",
   "lastOpenFiles": [
+    "Stat154/One Hot Regression, Ridge Regression, and Lasso.md",
     "Stat135/Classification.md",
     "Stat135/Asymptotic MLEs.md",
     "Stat155 Game Theory/General Sum Games.md",
     "AI Engineering/Resources.md",
     "Pasted image 20261218033926.png",
     "AI Engineering/Agentic AI Frameworks.md",
-    "Stat154/One Hot Regression, Ridge Regression, and Lasso.md",
     "Stat155 Game Theory/Social Choice.md",
     "Stat155 Game Theory/Auctions.md",
     "Stat154/Machine Learning Foundations.md",
