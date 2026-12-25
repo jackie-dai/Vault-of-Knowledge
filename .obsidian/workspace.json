@@ -25,12 +25,14 @@
             "id": "c31b3c8129270574",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Cooking/Recipes/Grains/Spicy, Crunchy, Creamy Polenta.pdf"
+                "file": "Cooking/Recipes/Pasta.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Spicy, Crunchy, Creamy Polenta"
+              "icon": "lucide-file",
+              "title": "Pasta"
             }
           },
           {
@@ -274,19 +276,19 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1a93259cabede32e",
+  "active": "c31b3c8129270574",
   "lastOpenFiles": [
-    "Cooking/Recipes/Snacks/[L9] Snacks.pptx.pdf",
-    "Cooking/Recipes/Snacks/Tropikale Smoothie.pdf",
-    "Cooking/Recipes/Snacks/Tortilla Chips.pdf",
-    "Cooking/Recipes/Snacks/Sweet Potato Fries.pdf",
-    "Cooking/Recipes/Snacks/Oatmeal Energy Bites.pdf",
-    "Cooking/Recipes/Snacks/Mexican Chocolate Tofu Pudding.pdf",
-    "Cooking/Recipes/Snacks/Kale Chips.pdf",
-    "Cooking/Recipes/Snacks/Hummus.pdf",
-    "Cooking/Recipes/Snacks/Guacamole.pdf",
-    "Cooking/Recipes/Snacks/Cottage Cheese & Basil Dip.docx.pdf",
-    "Cooking/Recipes/Snacks/Carrot Breakfast Cookies.pdf",
+    "Cooking/Recipes/One Pan/[L7] One Pot_Sheet Pan Meals.pptx.pdf",
+    "Cooking/Recipes/One Pan/Lemon Rosemary Chicken.pdf",
+    "Cooking/Recipes/One Pan/Hearty Lentil Stew.pdf",
+    "Cooking/Recipes/One Pan/Sausage Sheet pan.docx.pdf",
+    "Cooking/Recipes/One Pan/Greek Turkey and Rice Skillet.pdf",
+    "Cooking/Recipes/One Pan/Curried Lentil, Tomato, and Coconut Soup.pdf",
+    "Cooking/Recipes/One Pan/Chili-Lime Tilapia.pdf",
+    "Cooking/Recipes/One Pan/Beef Stroganoff.pdf",
+    "Cooking/Recipes/One Pan/African-Inspired Peanut Stew.pdf",
+    "Cooking/Recipes/One Pan/Tandoori Tofu and Veggies.pdf",
+    "Cooking/Recipes/One Pan/Spinach and Artichoke Pasta.pdf",
     "Stat154/One Hot Regression, Ridge Regression, and Lasso.md",
     "Stat135/Classification.md",
     "Stat135/Asymptotic MLEs.md",
